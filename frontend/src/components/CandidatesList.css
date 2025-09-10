@@ -1,0 +1,64 @@
+.candidate-list-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.candidate-list-title {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #333;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.candidate-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.candidate-table th, .candidate-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.candidate-table th {
+    background: #f0f0f0;
+    font-weight: 500;
+}
+
+.candidate-table tr:last-child td {
+    border-bottom: none;
+}
+
+.edit-btn, .delete-btn {
+    margin-right: 8px;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.edit-btn {
+    background: #1976d2;
+    color: #fff;
+}
+
+.delete-btn {
+    background: #d32f2f;
+    color: #fff;
+}
+
+.edit-btn:hover {
+    background: #1565c0;
+}
+
+.delete-btn:hover {
+    background: #c62828;
+}
